@@ -234,3 +234,11 @@ The unauthenticated `GET /health` endpoint mirrors this payload (without requiri
 - Ship cache stats and health metrics to your preferred observability stack (Grafana/Prometheus/etc.) once production traffic is available.
 
 > **Note**: As of recent releases, OpalMind operates as a **read-only analytics platform**. All tracking endpoints (`/track/*`) have been removed. The service now focuses exclusively on querying and reporting Matomo analytics data through the `/tools/*` endpoints.
+
+## License
+
+OpalMind is licensed under the Apache License, Version 2.0 (Apache-2.0).
+
+Copyright © 2025 Putte Arvfors.
+
+See the [LICENSE](LICENSE) and [NOTICE](NOTICE) files for details.
